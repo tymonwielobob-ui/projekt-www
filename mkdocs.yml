@@ -1,1 +1,15 @@
+site_name: Poradnik dla pierwszoklasisty
+site_description: Pracownie, plan dnia, sprawy szkolne i najczęstsze pytania.
+site_url: https://LOGIN.github.io/poradnik-pierwszoklasisty/
 
+theme:
+  name: material
+  language: pl
+
+nav:
+  - Start: index.md
+  - Pracownie: pracownie.md
+  - Plan dnia: plan-dnia.md
+  - Gdzie co załatwić: sprawy.md
+  - FAQ: faq.md
+  - Kontakt: kontakt.md
