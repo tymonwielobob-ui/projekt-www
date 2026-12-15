@@ -1,6 +1,6 @@
 site_name: Poradnik dla pierwszoklasisty
 site_description: Pracownie, plan dnia, sprawy szkolne i najczęstsze pytania.
-site_url: https://LOGIN.github.io/poradnik-pierwszoklasisty/
+site_url: https://tymonwielobob-ui.github.io/projekt-www/
 
 theme:
   name: material
